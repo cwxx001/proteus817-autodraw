@@ -1,0 +1,120 @@
+{
+  "title": "Four resistor junction",
+  "grid_mm": 1.27,
+  "layout": {
+    "auto_orient": false
+  },
+  "devices": [
+    {
+      "ref": "R1",
+      "device": "RES",
+      "library": "DEVICE",
+      "value": "1k",
+      "position_mm": [
+        -20.32,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "ref": "R2",
+      "device": "RES",
+      "library": "DEVICE",
+      "value": "1k",
+      "position_mm": [
+        20.32,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "ref": "R3",
+      "device": "RES",
+      "library": "DEVICE",
+      "value": "1k",
+      "position_mm": [
+        0,
+        20.32
+      ],
+      "rotation": 90
+    },
+    {
+      "ref": "R4",
+      "device": "RES",
+      "library": "DEVICE",
+      "value": "1k",
+      "position_mm": [
+        0,
+        -20.32
+      ],
+      "rotation": 90
+    }
+  ],
+  "nets": [
+    {
+      "name": "COMMON",
+      "pins": [
+        "R1.2",
+        "R2.1",
+        "R3.1",
+        "R4.2"
+      ],
+      "style": "wires"
+    },
+    {
+      "name": "PORT1",
+      "pins": [
+        "R1.1"
+      ],
+      "terminal": {
+        "kind": "bidir",
+        "name": "PORT1"
+      }
+    },
+    {
+      "name": "PORT2",
+      "pins": [
+        "R2.2"
+      ],
+      "terminal": {
+        "kind": "bidir",
+        "name": "PORT2"
+      }
+    },
+    {
+      "name": "PORT3",
+      "pins": [
+        "R3.2"
+      ],
+      "terminal": {
+        "kind": "bidir",
+        "name": "PORT3"
+      }
+    },
+    {
+      "name": "PORT4",
+      "pins": [
+        "R4.1"
+      ],
+      "terminal": {
+        "kind": "bidir",
+        "name": "PORT4"
+      }
+    }
+  ],
+  "grid_routes": [
+    {
+      "kind": "cross",
+      "at_mm": [
+        0,
+        0
+      ],
+      "pins": [
+        "R1.2",
+        "R2.1",
+        "R3.1",
+        "R4.2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "LED output",
+  "devices": [
+    {
+      "ref": "R1",
+      "device": "RES",
+      "library": "DEVICE",
+      "value": "1k"
+    },
+    {
+      "ref": "D1",
+      "device": "LED-RED",
+      "library": "ACTIVE"
+    }
+  ],
+  "nets": [
+    {
+      "name": "DRIVE",
+      "pins": [
+        "R1.1"
+      ],
+      "terminal": {
+        "kind": "input",
+        "name": "DRIVE"
+      }
+    },
+    {
+      "name": "LED_A",
+      "pins": [
+        "R1.2",
+        "D1.A"
+      ],
+      "style": "wires"
+    },
+    {
+      "name": "GND",
+      "pins": [
+        "D1.K"
+      ],
+      "terminal": {
+        "kind": "ground",
+        "name": "GND"
+      }
+    }
+  ]
+}
